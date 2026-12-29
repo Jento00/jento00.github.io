@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jento00.twa",
+      "sha256_cert_fingerprints": [
+        "3A:47:67:69:F6:B8:71:83:E6:DE:44:4C:75:7C:E9:E1:FE:EA:73:89:42:77:4B:38:45:4C:DD:98:32:12:47:11"
+      ]
+    }
+  }
+]
+```[cite: 12, 14]
